@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Talking Drum</title>
+  <meta name="description" content="An augmented steel tongue drum.">
+  <meta property="og:title" content="The Talking Drum">
+  <meta property="og:description" content="An augmented steel tongue drum.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="site-bar__home" href="index.html">
+        <span>The Talking Drum</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Pages">
+        <ul>
+          <li><a href="project.html">The Background</a></li>
+          <li><a href="design.html">The Design</a></li>
+          <li><a href="result.html">The Result</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="hero">
+      <img src="images/the-talking-drum.JPG" class = "no-border"
+        alt="The Talking Drum from above: a green steel tongue drum in a plywood box with five foam pads, LEDs and a Trill Bar">
+      <div class="hero__text">
+        <h1>The Talking Drum</h1>
+      </div>
+    </div>
+
+    <div class="intro">
+      <p>The Talking Drum is a steel tongue drum augmented with live sound processing. A piezo pickup captures the
+        drum's sound, which a Bela board processes in real time with four effects: shimmer reverb, freeze, chorus &amp;
+        timbre transfer. Effects are enabled/disabled with pressure pads on the enclosure (and timbral presets with a
+        4-position switch), and a Bela Trill Bar controls the parameters of the effects. A looper also records the Trill
+        Bar movements and plays them back, so the effects can be dynamically moving while you continue to play the drum.
+      </p>
+      <p class="byline">Hugo Ongetta-Dagnoni, 2026. IDMT, Queen Mary University of London</p>
+      <p><a class="button" href="paper/the-talking-drum-pdf.pdf" target="_blank">Link to paper (PDF)</a></p>
+      <p>This page is an overview of the instrument. For the full story, see <a href="#explore">the three pages
+          below</a>.</p>
+    </div>
+
+  <section id="how-it-works">
+  <h2>How it works</h2>
+  <p>The diagram follows the sound from left to right: the piezo's signal is cleaned up in C++ (filtering, EQ and
+    a limiter), then passes through the four Pure Data effects in a fixed order on its way to the speakers.
+    Alongside it, the C++ control code reads the pads, switch and Trill Bar, and tells Pure Data which effects are
+    on and how to set them.</p>
+  <figure class="wide">
+    <img src="images/talking-drum-block-diagram.drawio.svg"
+      alt="Block diagram of The Talking Drum, from the pickup and controls through the Bela to the speakers">
+    <figcaption>How The Talking Drum works.</figcaption>
+  </figure>
+</section>
+
+<section id="demo">
+      <h2>Video Demonstration</h2>
+      <div class="split">
+        <div class="text">
+          <p>Here's a full tour of The Talking Drum's capabilities.</p>
+          <p>The full concert performance is on <a href="result.html">The Result</a>.</p>
+        </div>
+        <div class="media">
+          <div class="video" style="width: 100%; margin-inline: auto;">
+            <iframe src="https://www.youtube.com/embed/cHWhTI29T0M" title="The Talking Drum: video demonstration"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="explore">
+      <h2>Now go, explore!</h2>
+      <p>Get the full details from each of these subpages:</p>
+      <ul class="toc">
+        <li>
+          <a href="project.html">
+            <span class="toc__title">The Background</span>
+          </a>
+        </li>
+        <li>
+          <a href="design.html">
+            <span class="toc__title">The Design</span>
+          </a>
+        </li>
+        <li>
+          <a href="result.html">
+            <span class="toc__title">The Result</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="acknowledgements">
+      <h2>Acknowledgements</h2>
+      <p>A big thank you to Anna Xambó Sedó &amp; Charis Saitis for teaching &amp; guiding me throughout this module;
+        and to Geetha Bommireddy in the Materials Lab, without Geetha's endless help and advice, this project wouldn't
+        have seen the light of day! Many thanks to my coursemates, performance partners, and friends, Nadezhda and Nico,
+        for a lovely working environment, and for putting up with me for this long!</p>
+      <p>Thank you all.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>The Talking Drum, by Hugo Ongetta-Dagnoni, 2026</p>
+      <p style="flex-basis: 100%; font-size: 0.8rem;">This website was created with the (NON-EXCLUSIVE) assistance of
+        Generative AI.</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/hugo-ongetta-dagnoni-94b21b304" aria-label="LinkedIn"><i
+              class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+        <li><a href="https://github.com/hyuugoh" aria-label="GitHub"><i class="fa-brands fa-github"
+              aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

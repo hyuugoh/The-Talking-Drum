@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Background - The Talking Drum</title>
+  <meta name="description" content="The wider context, the idea behind the drum, and what I set out to do.">
+  <meta property="og:title" content="The background - The Talking Drum">
+  <meta property="og:description" content="The wider context, the idea behind the drum, and what I set out to do.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="site-bar__home" href="index.html">
+        <span>The Talking Drum</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Pages">
+        <ul>
+          <li><a href="project.html">The Background</a></li>
+          <li><a href="design.html">The Design</a></li>
+          <li><a href="result.html">The Result</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <h1>The Background</h1>
+    </div>
+
+    <section id="context">
+      <h2>Context</h2>
+      <div class="split images-left">
+        <div class="text">
+          <h3>Tongue drums</h3>
+          <p>The steel tongue drum belongs to the idiophone family of instruments, those whose own body vibrates to make
+            their sound ('Slit drum', 2026). Its oldest relative is the wooden slit drum, a hollowed log or length of
+            bamboo found in a multitude of cultures across Africa, Southeast Asia, the Pacific and the Americas ('Slit
+            drum', 2026). Makers form a tongue by cutting three sides of a rectangle and leaving the fourth attached,
+            and how thick or how long the maker makes a tongue decides its pitch. Closing off the ends turns the shell
+            into a resonating chamber that amplifies the struck tongues ('Slit drum', 2026). The Aztec teponaztli is a
+            famous example. These drums are carved from a hollowed hardwood log, with an H-shaped cut on top that leaves
+            two tongues to be played with rubber-headed mallets. Their makers varied the length or thickness of the two
+            tongues to create two pitches, usually a third or a fourth apart ('Teponaztli', 2026; The Metropolitan
+            Museum of Art, n.d.).</p>
+          <p>The steel tongue drum as we know it today grew out of two lines of instrument making. The first was the
+            tongue drum cut from steel. Jim Doble built his Whale Drum in 1990, and Felle Vega's Tambiro drew wide
+            attention online in 2005 (Paniverse, 2023). Separately in 2000, Felix Rohner and Sabina Schärer of PANArt in
+            Bern, Switzerland, developed the Hang, a steel instrument based on the Trinidadian steelpan that inspired
+            today's handpans ('Hang (instrument)', 2026). Hangs were expensive and hard to obtain, so in 2007 Dennis
+            Havlena combined the two ideas, cutting tongues laid out like the Hang's notes into an empty propane tank
+            ('Steel tongue drum', 2026). He called it the 'Hank Drum', a mashup of 'Hang' and 'tank', and shared
+            instructions so others could build their own (Paniverse, 2023). Many companies now make commercial versions.
+          </p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/teponaztli.webp" alt="A carved wooden teponaztli slit drum">
+            <figcaption>A teponaztli. Image: Garcia-Munoz (2013), Figure 1.1.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/hank-drum.jpg" alt="Dennis Havlena playing a Hank Drum made from a propane tank">
+            <figcaption>Dennis Havlena playing his Hank Drum, made from a propane tank. Image: Oddmusic (n.d.).
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="split" style="--media-share: 3fr;">
+        <div class="text">
+          <h3>Augmented and hybrid instruments</h3>
+          <p>Electro-acoustic tongue drums and handpans are now common. Many come with a built-in piezo pickup and jack
+            output to be plugged into amps or a computer (Thomann, n.d.; Wuolio, n.d.). Players also often fit a magnetic pickup
+            into their instruments (Meinl Percussion, n.d.). Handpan players often build
+            live sets around loop stations and software effects (Master the Handpan, n.d.). However, in these setups the
+            electronics are away from the instrument, the drum just sends its sound down a cable, and the player has to
+            use pedals, a laptop or a loop station to change it.</p>
+            <p>
+              A few tongue drums do put effects inside their drums, such as the first-generation GUDA-Fx (Zen-Percussion, 2014)
+              and BrandNewNoise's delay box (Vincent, 2022), but these are still set with knobs, so changing an effects means
+              to stop playing and fiddle around with a potentiometer/switch.
+              Research instruments have built processing into other percussion and run into the same limitation. The Digitally
+              Active Drum straps a Bela board onto a snare drum and is controlled with buttons and knobs (Williams and Overholt, 2021).
+              The Hybrid Hand Drum adds a Bela, piezos and a pressure sensor to a frame drum (Preisler and Overholt, 2025), and its
+              successor, a battery-powered cajón swaps the pressure sensor for knobs (Preisler and Overholt, 2026). El-Lamellophone runs
+              Pure Data effects on a BeagleBone, controlled by touch-sensitive tines, buttons, potentiometers, a pressure-sensor and a 
+              joystick (Trail et al., 2014). None of these are tongue drums, and are all controlled by turning, pressing or touching rather
+              than striking.
+              The closest example of struck control I found is a Yamaha second-generation TransAcoustic guitar which starts and stops its 
+              built-in looper when the player taps the body below the sound hole (Ridden, 2024).
+            </p>
+            <p>
+            These instruments vary in their sound processing. Most apply common effects such as reverb, delay and filtering. Some more interesting
+            examples include the Hybrid Drum, whose piezo excites Karplus-Strong string models that power synthesis (Preisler and Overholt, 2026), 
+            and Caress, which excites resonance models from struck piezo pads (Momeni, 2015).
+          </p>
+          <p>Low latency is also extremely important in digital instruments. Wessel and Wright (2002) argue that intimate control of a 
+            computer-based instrument depends on low, consistent latency between gesture and sound, suggesting around 10ms as the upper limit.
+          </p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/sansa.png"
+              alt="Front and back of Sansa, a sansula fitted with sensors and a microcontroller">
+            <figcaption>Sansa, a sansula augmented with sensors. Image: Macionis and Kapur (2018), <a
+                href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/korg-wavedrum.webp"
+              alt="The Korg Wavedrum, a round electronic hand drum with a playable head and rim">
+            <figcaption>The Korg Wavedrum. Image: MUSIC STORE professional (n.d.).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="motivation">
+      <h2>Motivation and aims</h2>
+      <div class="split images-left">
+        <div class="text">
+          <h3>Motivation</h3>
+          <p>
+            I bought my steel tongue drum recently and immediately fell in love with it. I collect instruments, and
+            this is definitely my favourite one because its sound is so beautiful and deep. For a while, I'd been
+            wanting to fit it with a pickup and was researching online about others that had done similar. When I
+            joined the university and found we would be making digital musical instruments, I instantly knew I wanted
+            my project to revolve around tongue drums.
+          </p>
+          <p>
+            Looking at how others have done this definitely shaped what I wanted to make. Electro-acoustic tongue
+            drums and handpans already exist (a common, easy hobby project to fit them with a piezo pickup, as I'd
+            learnt a few months prior!), but those who have fitted them with effects typically keep the audio processing out of
+            the instrument (apart from the few mentioned above). Typically, the drum sends its sound down into a pedalboard or laptop. This means you'd have to
+            stop playing, reach for a pedal, laptop or knob, then continue playing, which breaks up the flow of playing massively.
+            None of the instruments above combines processing on the instrument itself, struck effect controls and a transformation
+            of the sound that follows each note of the drum. I wanted to make that instrument!
+          </p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/steel-tongue-drum-example.webp"
+              alt="Meinl Sonic Energy 10-inch Octave Steel Tongue Drum in dark green, the drum The Talking Drum is built on">
+            <figcaption>This is my drum! A Meinl Sonic Energy Octave Steel Tongue Drum, F# minor, 432 Hz. Image: Meinl
+              Sonic Energy (n.d.).</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="text">
+          <h3 id="aims">Aims</h3>
+          <p>The research and my motivations translated into a set of aims for this project. We'll revisit these aims at
+            the end and see how we got on!</p>
+          <ul>
+            <li>Every effect should transform or manipulate the drum's sound rather than replace it or ruin the
+              psychedelic vibe of it, so the drum's natural sound stays
+              at the centre of the project.</li>
+            <li>
+              Playing it should feel like a natural extension of the instrument, rather than operating a computer
+              attached to the drum.
+              The controls should be quick to learn and intuitive enough to play from picking it up, and so that the
+              effects can be used
+              mid-performance without breaking the flow.
+            </li>
+            <li>Taking a lead from instruments like Sansa, all of the controls should be self-contained
+              on the drum. Unlike Sansa, which sends its data to a computer, the processing should be inside it too, so
+              it only needs power (and audio output) and the player doesn't have to fiddle with a pedalboard or an external
+              computer to play.</li>
+            <li>It needs to be reliable enough to perform with live, with as little latency as possible: the drum's
+              acoustic sound rings around the room as I play, so any delay would mean the audience hears the unprocessed
+              drum before the processed sound.</li>
+          </ul>
+          <p>
+            Now head over to <a href=design.html>The Design</a> to see how I built it!
+          </p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/steel-drum-aims.jpeg" alt="Early sketch of the drum">
+            <figcaption>Early sketch of the idea.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+
+    </section>
+
+    <section id="references">
+  <h2>References</h2>
+  <ul class="references">
+    <li>Aimi, R.M. (2007) <em>Hybrid percussion: extending physical instruments using sampled acoustics</em>. PhD
+      thesis. Massachusetts Institute of Technology. Available at: <a
+        href="https://dspace.mit.edu/handle/1721.1/38640">https://dspace.mit.edu/handle/1721.1/38640</a> (Accessed:
+      12 December 2026).</li>
+    <li>Garcia-Munoz, I. (2013) <em>Transforming the teponaztli</em>. MA thesis. University of California, San Diego.
+      Available at: <a href="https://escholarship.org/uc/item/8vv4k7nb">https://escholarship.org/uc/item/8vv4k7nb</a>
+      (Accessed: 12 December 2026).</li>
+    <li>'Hang (instrument)' (2026) <em>Wikipedia</em>. Available at: <a
+        href="https://en.wikipedia.org/wiki/Hang_(instrument)">https://en.wikipedia.org/wiki/Hang_(instrument)</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Korg (n.d.) <em>WAVEDRUM Global Edition</em>. Available at: <a
+        href="https://www.korg.com/us/products/drums/wavedrum_global_edition/page_1.php">https://www.korg.com/us/products/drums/wavedrum_global_edition/page_1.php</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Macionis, M.J. and Kapur, A. (2018) 'Sansa: a modified sansula for extended compositional techniques using
+      machine learning', in <em>Proceedings of the International Conference on New Interfaces for Musical Expression
+        (NIME 2018)</em>. Blacksburg, Virginia, pp. 78–81. Available at: <a
+        href="https://doi.org/10.5281/zenodo.1302685">https://doi.org/10.5281/zenodo.1302685</a> (Accessed: 12
+      December 2026).</li>
+    <li>Master the Handpan (n.d.) <em>Handpan looping</em>. Available at: <a
+        href="https://masterthehandpan.com/blog/handpan-looping">https://masterthehandpan.com/blog/handpan-looping</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Meinl Percussion (n.d.) <em>Sonic Energy Magnetic Pickup (SEPU)</em>. Guitar Center. Available at: <a
+        href="https://www.guitarcenter.com/MEINL/Sonic-Energy-Magnetic-Pickup-1500000344408.gc">https://www.guitarcenter.com/MEINL/Sonic-Energy-Magnetic-Pickup-1500000344408.gc</a>
+      (Accessed: 18 December 2026).</li>
+    <li>Meinl Sonic Energy (n.d.) <em>10" Medium Octave Steel Tongue Drum, F# Minor, 8 Notes, 432 Hz, Dark Green -
+        MOSTD4DG</em>. Available at: <a
+        href="https://meinlsonicenergy.com/en/products/mostd4dg-m171800.html">https://meinlsonicenergy.com/en/products/mostd4dg-m171800.html</a>
+      (Accessed: 12 December 2026).</li>
+    <li>The Metropolitan Museum of Art (n.d.) <em>Drum (Teponaztli)</em>, 15th–16th century. Available at: <a
+        href="https://www.metmuseum.org/art/collection/search/312583">https://www.metmuseum.org/art/collection/search/312583</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Momeni, A. (2015) 'Caress: an electro-acoustic percussive instrument for caressing sounds', in
+      <em>Proceedings of the International Conference on New Interfaces for Musical Expression (NIME 2015)</em>. Baton
+      Rouge, Louisiana, pp. 245–250. Available at: <a
+        href="https://doi.org/10.5281/zenodo.1179142">https://doi.org/10.5281/zenodo.1179142</a> (Accessed: 18
+      December 2026).</li>
+    <li>MUSIC STORE professional (n.d.) <em>Korg Wavedrum Global Edition</em>. Available at: <a
+        href="https://www.musicstore.com/en_GB/GBP/Korg-Wavedrum-Global-Edition/art-SYN0004256-000">https://www.musicstore.com/en_GB/GBP/Korg-Wavedrum-Global-Edition/art-SYN0004256-000</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Oddmusic (n.d.) <em>Hank Drum - Propane Tank Drum by Dennis Havlena, inspired by the Hang Drum</em>.
+      Available at: <a
+        href="https://www.oddmusic.com/gallery/hank-drum.html">https://www.oddmusic.com/gallery/hank-drum.html</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Paniverse (2023) <em>Tongue Drums - a modern musical instrument and an interesting open source story</em>.
+      Available at: <a href="https://paniverse.org/tongue-drums/">https://paniverse.org/tongue-drums/</a> (Accessed:
+      12 December 2026).</li>
+    <li>Preisler, C. and Overholt, D. (2025) 'Hybrid Hand Drum: where tradition resonates through technology', in
+      <em>Proceedings of the International Conference on New Interfaces for Musical Expression (NIME 2025)</em>.
+      Canberra, Australia, pp. 489–494. Available at: <a
+        href="https://doi.org/10.5281/zenodo.15698938">https://doi.org/10.5281/zenodo.15698938</a> (Accessed: 18
+      December 2026).</li>
+    <li>Preisler, C. and Overholt, D. (2026) 'Hybrid Drum: iterative development toward standalone operation and
+      physical feedback', in <em>Proceedings of the International Conference on New Interfaces for Musical Expression
+        (NIME 2026)</em>. London, pp. 396–402. Available at: <a
+        href="https://doi.org/10.5281/zenodo.20784155">https://doi.org/10.5281/zenodo.20784155</a> (Accessed: 18
+      December 2026).</li>
+    <li>Ridden, P. (2024) 'Yamaha effects-packing acoustic puts looping on tap', <em>New Atlas</em>, 11 October.
+      Available at: <a
+        href="https://newatlas.com/music/yamaha-second-generation-transacoustic-tag3c/">https://newatlas.com/music/yamaha-second-generation-transacoustic-tag3c/</a>
+      (Accessed: 17 December 2026).</li>
+    <li>Shier, J., Saitis, C., Robertson, A. and McPherson, A. (2024) 'Real-time timbre remapping with differentiable
+      DSP', <em>arXiv</em>, 2407.04547. Available at: <a
+        href="https://arxiv.org/abs/2407.04547">https://arxiv.org/abs/2407.04547</a> (Accessed: 12 December 2026).</li>
+    <li>'Slit drum' (2026) <em>Wikipedia</em>. Available at: <a
+        href="https://en.wikipedia.org/wiki/Slit_drum">https://en.wikipedia.org/wiki/Slit_drum</a> (Accessed: 12
+      December 2026).</li>
+    <li>Sound On Sound (n.d.) <em>Mogees</em>. Available at: <a
+        href="https://www.soundonsound.com/reviews/mogees">https://www.soundonsound.com/reviews/mogees</a> (Accessed:
+      12 December 2026).</li>
+    <li>'Steel tongue drum' (2026) <em>Wikipedia</em>. Available at: <a
+        href="https://en.wikipedia.org/wiki/Steel_tongue_drum">https://en.wikipedia.org/wiki/Steel_tongue_drum</a>
+      (Accessed: 12 December 2026).</li>
+    <li>'Teponaztli' (2026) <em>Wikipedia</em>. Available at: <a
+        href="https://en.wikipedia.org/wiki/Teponaztli">https://en.wikipedia.org/wiki/Teponaztli</a> (Accessed: 12
+      December 2026).</li>
+    <li>Thomann (n.d.) <em>Beat Root G Major Black Multi Scale EA</em>. Available at: <a
+        href="https://ae.thomann.de/beat_root_g_major_black_multi_scale_ea.htm">https://ae.thomann.de/beat_root_g_major_black_multi_scale_ea.htm</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Trail, S., MacConnell, D., Jenkins, L., Snyder, J., Tzanetakis, G. and Driessen, P. (2014) 'El-Lamellophone:
+      a low-cost, DIY, open framework for acoustic lemellophone based hyperinstruments', in <em>Proceedings of the
+        International Conference on New Interfaces for Musical Expression (NIME 2014)</em>. London, pp. 537–540.
+      Available at: <a href="https://doi.org/10.5281/zenodo.1178959">https://doi.org/10.5281/zenodo.1178959</a>
+      (Accessed: 18 December 2026).</li>
+    <li>Vincent, R. (2022) 'Tongue Drum delay box: mallet melodies memorised', <em>Gearnews</em>, 19 February.
+      Available at: <a
+        href="https://www.gearnews.com/tongue-drum-delay-box-mallet-melodies-memorised">https://www.gearnews.com/tongue-drum-delay-box-mallet-melodies-memorised</a>
+      (Accessed: 17 December 2026).</li>
+    <li>Wessel, D. and Wright, M. (2002) 'Problems and prospects for intimate musical control of computers',
+      <em>Computer Music Journal</em>, 26(3), pp. 11–22. Available at: <a
+        href="https://doi.org/10.1162/014892602320582945">https://doi.org/10.1162/014892602320582945</a> (Accessed: 17
+      December 2026).</li>
+    <li>Williams, P. and Overholt, D. (2021) 'Design and evaluation of a digitally active drum', <em>Personal and
+        Ubiquitous Computing</em>, 25(4), pp. 783–795. Available at: <a
+        href="https://doi.org/10.1007/s00779-020-01391-6">https://doi.org/10.1007/s00779-020-01391-6</a> (Accessed:
+      17 December 2026).</li>
+    <li>Wuolio, L. (n.d.) 'First contact with electro-acoustic cupolas', <em>The Cupolist</em>. Available at: <a
+        href="https://medium.com/the-cupolist/first-contact-with-electro-acoustic-cupolas-f4addafaca19">https://medium.com/the-cupolist/first-contact-with-electro-acoustic-cupolas-f4addafaca19</a>
+      (Accessed: 12 December 2026).</li>
+    <li>Zen-Percussion (2014) <em>GUDA-Fx: Instructions</em>. Available at: <a
+        href="https://guda-drum.com/guda-fx-specification">https://guda-drum.com/guda-fx-specification</a> (Accessed:
+      17 December 2026).</li>
+  </ul>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>The Talking Drum, by Hugo Ongetta-Dagnoni, 2026</p>
+      <p style="flex-basis: 100%; font-size: 0.8rem;">This website was created with the (NON-EXCLUSIVE) assistance of
+        Generative AI.</p>
+        <ul>
+      <li><a href="https://www.linkedin.com/in/hugo-ongetta-dagnoni-94b21b304" aria-label="LinkedIn"><i
+            class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+      <li><a href="https://github.com/hyuugoh" aria-label="GitHub"><i class="fa-brands fa-github"
+            aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

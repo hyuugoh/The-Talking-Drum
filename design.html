@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Design - The Talking Drum</title>
+  <meta name="description"
+    content="From steel to wood and back to steel, how the final drum was built, and the choices behind it.">
+  <meta property="og:title" content="The Design - The Talking Drum">
+  <meta property="og:description"
+    content="From steel to wood and back to steel, how the final drum was built, and the choices behind it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="site-bar__home" href="index.html">
+        <span>The Talking Drum</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Pages">
+        <ul>
+          <li><a href="project.html">The Background</a></li>
+          <li><a href="design.html">The Design</a></li>
+          <li><a href="result.html">The Result</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <h1>The Design</h1>
+    </div>
+
+    <section id="design-process">
+      <h2>Initial designs</h2>
+      <div class="split">
+        <div class="text">
+          <p>
+            The Talking Drum actually went through a few permutations before landing on the concept it became. The
+            first idea was to make a tongue drum with a plastic chassis and six sensors on top, with potentiometers
+            controlling the parameters of the effects, essentially a MIDI
+            controller with built-in effects (akin to <a href="https://news.sparkfun.com/2623">SparkFun's Digital
+              Handpan</a>). I dropped this idea when I realised I didn't have enough analogue inputs, and wasn't
+            confident enough to buy and test a multiplexer. My second idea was to hack my own steel tongue drum (an
+            idea that, obviously, I would eventually come back to!), but it's my only drum, and an expensive one at
+            that, so I'd have one shot with no room to break anything while experimenting (the idea here was that I
+            would modify the drum directly, rather than building a chassis around it).
+          </p>
+          <p>
+            So, I ended up combining the two ideas for, what I thought was, my final idea. I would build my own wooden
+            tongue drum and 'hack' the sound it produced. I did heavy research into this idea. I looked at how tongue
+            drums are made (there are lots of fantastic resources for making your own tongue drum! See GET
+            HANDS DIRTY, 2018; Loar, 2022; WhosTheVoss, 2024) and I designed a drum with six tongues cut into a maple
+            top,
+            16-19mm thick, and tuned to the F# minor pentatonic (F#3, A3, B3, C#4, E4, F#4). A big problem I had read
+            about
+            was buzzing. The whole body of the tongue drum resonates to get the deep, rich sound, so loose components
+            (or really
+            any components) and wiring would rattle while it's being played. The solution I came up with was a
+            two-chamber design.
+            The top (resonating) chamber, made of the maple top & birch plywood sides, would be left to resonate alone
+            with only
+            piezos in there to pick up the tongues, while the electronics chamber underneath would hold the Bela,
+            pressure sensors
+            set into its sides on the outside that I could hit with hand/mallet, potentiometers for effect parameters, a
+            rotary switch
+            for timbre transfer and status LEDs (sounds familiar?).
+          </p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/wooden-drum-design-1.jpeg" alt="Pencil sketch of the first wooden drum design">
+            <figcaption>Design 1: the first sketch.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/wooden-drum-design-2.jpeg" alt="Pencil sketch of the two-chamber wooden drum">
+            <figcaption>Design 2: two chambers, with piezos on the inner wall and foam pads between them.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-row wide">
+        <figure>
+          <img src="images/wooden-drum-top-view.jpeg" alt="Top view sketch showing six tongues on a maple top">
+          <figcaption>Top view: six tongues in F# minor pentatonic, cut into a 16-19 mm maple top.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/wooden-drum-side-view.jpeg"
+            alt="Side view sketch showing the resonating and electronics chambers">
+          <figcaption>Side view: the resonating chamber on top and the electronics chamber underneath.</figcaption>
+        </figure>
+      </div>
+
+      <div class="wide">
+        <div class="text">
+          <p>
+            While making this design, my mind was buzzing with sound manipulation ideas. Some standouts were freeze,
+            timbre transfer,
+            granular stutter, delay, reverb, adding 'memory' to the drum that weaves fragments of what I've played into
+            new ones.
+            An idea I wish I'd pursued further was to have a call and response with the drum, where every few strikes
+            the drum
+            would answer with a modified version of what I'd just played like it was talking back to me. This is
+            actually where the name
+            'The Talking Drum' comes from (along with the <a href="https://www.youtube.com/watch?v=OX6WB0vlDUg">King
+              Crimson track </a> of the same name).
+          </p>
+          <p>
+            Ultimately though, this idea was shelved for a future project (and one that I definitely intend to do, stay
+            tuned!), as the
+            work required to not only build the drum, make sure it actually resonates properly, make sure it doesn't
+            buzz etc. AND
+            develop the electronics AAAND the software was outside of the time limit and general scope of this project
+            (Plus it would have been
+            far too expensive for the £50 budget that we were allocated, just the maple top alone would have eaten most
+            of it up!).
+          </p>
+          <p>
+            But that's not to say that these ideas and research were useless! Clever and astute readers may have spotted
+            a lot
+            of themes that would be incorporated into the final instrument. Such as the piezo setup, pressure sensors,
+            rotary switch,
+            status LEDs, freeze and timbre transfer all made it through the chopping block. What changed was the drum
+            underneath them.
+            Instead of building a new drum from scratch, I went back to my second idea and took the plunge with the drum
+            I already had,
+            my (dearly beloved) steel tongue drum.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="final-design">
+      <h2>Final design</h2>
+      <div class="wide">
+        <h3>The tongue drum Mk. 2 (or 3? 4?)</h3>
+        <p>
+          The plan for Mk. 2 was easy to say but lots (and lots) of work to do. I had to build a box for the steel
+          tongue drum
+          to sit in, put every control on the top of that box and hide all the electronics inside it while leaving the
+          drum itself
+          untouched. Unlike what I was thinking for the second idea, nothing on the drum would be drilled or glued so,
+          if anything
+          went wrong, the worst case was a ruined box rather than a ruined drum (and ruined heart). The build happened
+          in three stages.
+          Making the box, making the electronics then making the software.
+        </p>
+      </div>
+
+      <h3>Making the box</h3>
+
+      <div class="split">
+        <div class="text">
+          <p>The box enclosure is a finger-jointed box (meaning the edges interlock like puzzle pieces, which holds it
+            strong without screws, just glue required), laser cut from 6mm birch plywood. I drew every panel by hand
+            first. The top and bottom are 440 x 340 mm, and the back and the two sides are 90 mm tall. The front is a
+            plain 440 x 90 mm rectangle with no finger joints at all because it was meant to be a hinged door, so the
+            box could close up completely and still open for repairs.</p>
+          <p>The top panel had a single 150mm hole for the drum to sit in (extended to 160mm in a later version) thats
+            centred left to right, with 145 mm either side. It sits 75 mm from the back edge and 115 mm from the front,
+            leaving a wider strip along the front where the Trill Bar goes.</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/1-steel-tongue-box-final-specs.jpeg"
+              alt="Hand-drawn plans for the bottom, sides, back and front panels with measurements">
+            <figcaption>Plans for the bottom, sides, back and front panels.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/2-steel-tongue-box-top.jpeg"
+              alt="Hand-drawn plan of the top panel with a 150 mm hole for the drum">
+            <figcaption>The top panel.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="split images-left">
+        <div class="text">
+          <p>Then I did the layout of the controls, and this is where I put in a ridiculous amount of effort (probably
+            more than was necessary). Before cutting anything, I sketched where every control would go. My first layout
+            put a pressure pad (a force-sensitive resistor, or FSR) in each corner of the top, each with its own status
+            LED, the Trill Bar along the front below the drum, a rotary switch for the timbre presets, and a ring of
+            foam around the drum's hole for it to rest on. Only four pads appear in this sketch, the looper joined later
+            on.</p>
+          <p>Next, I cut a first version of the box with only the drum hole, sat the drum in it, and drew the components
+            onto the wood in pencil. Each FSR's outline (a round sensing area with a long tail for its connector) went
+            inside its own pad area, the Trill Bar was marked out 1.8 cm from the front edge, and the back panel got
+            positions for the audio and power sockets, (changed later to be in the centre) 1.5 cm up from the bottom.
+          </p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/3-steel-tongue-box-sensor-specs.jpeg"
+              alt="Sketch of the top panel layout with four pads, LEDs, the drum hole and the Trill Bar">
+            <figcaption>Overly detailed measurements on the top of the drum.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="text">
+          <p>Each panel was cut on the laser cutter in the MAT lab. I cut the next versions of the top panel out of MAT
+            board, to save money on the wood I'd be wasting. I could then push the parts into it (the Trill Bar, an FSR
+            and an LED) and check that every hole lined up before cutting the final version in birch.</p>
+          <p>The hinged front never happened. As the deadline got closer, I decided my time was better spent on the
+            electronics and software than on a door (along with near constant debugging of the electronics) so the front
+            of the box was left open.</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/6-steel-tongue-MAT-top.jpeg"
+              alt="A test top panel cut from MAT board with the Trill Bar, an FSR and an LED fitted">
+            <figcaption>The test top panel in MAT board, with the Trill Bar, an FSR and an LED fitted.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/7-steel-tongue-front-hinge.jpeg"
+              alt="The plywood box seen from the front, with the drum on top">
+            <figcaption>The front was meant to be a hinged door, you can see the front panel that would become a door here.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <h3>Making the electronics</h3>
+
+      <div class="split images-left">
+        <div class="text">
+          <p>With the box cut, I moved on to the electronics. The brain of the drum is a Bela Gem Stereo, a small
+            computer built for very low-latency audio.</p>
+          <p>The first thing to sort out was the piezo pickup. When plugged directly into the Bela, the audio is far too
+            thin. A piezo is a high-impedance source, so connecting it directly to an audio input loses a lot of its
+            level especially in the bass. On my supervisor's advice, I built a small buffer (a type of preamp) around an
+            op-amp. It gives
+            the piezo the very high-impedance load it needs so its full signal reaches the Bela.
+            You can hear the difference in the two videos below.
+          </p>
+          <p>Each FSR is wired as a voltage divider with the sensor and a fixed resistor in series, and with the Bela
+            reading the voltage between them. Pressing the sensor lowers its resistance, so the voltage rises. The
+            resistor sets how sensitive this is, and because my pads would sit under foam, which soaks up some of each
+            hit, I chose a value that kept them responsive through it (10kΩ, which is a very common choice). For the
+            LEDs, I tried different resistors
+            until the brightness looked right (and fine-tuned it later in code), I ended up choosing 1.5kΩ resistors.
+          </p>
+          <p>I tested the rotary switch with crocodile clips on a breadboard, which was about as messy as it looks.
+            Instead of giving each of its four positions its own input, I wired it as a voltage ladder. I put
+            three resistors in series between 3.3 V and ground, with the switch picking off different points along the
+            chain in each position. That gives 3.3 V, about 2.2 V, about 1.1 V and 0 V, so all four presets come in on a
+            single analogue input. This mattered because I was starting to run out of analogue inputs on the Bela (5 for
+            the FSRs, and now 1 for the rotary switch), and that's what ended my very first idea.</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/8-piezo-preamp-breadboard.jpeg"
+              alt="The piezo preamp built on a breadboard next to the Bela Gem Stereo">
+            <figcaption>The piezo preamp on a breadboard, next to the Bela.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/9-rotary-switch-breadboard.jpeg"
+              alt="The rotary switch connected to a breadboard with crocodile clips">
+            <figcaption>Testing the rotary switch with crocodile clips.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-row wide">
+        <figure>
+          <video controls playsinline preload="metadata" style="width: 100%; max-height: 36rem;">
+            <source src="images/piezo-no-preamp.mp4" type="video/mp4">
+          </video>
+          <figcaption>The piezo straight into the Bela, with no preamp.</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="metadata" style="width: 100%; max-height: 36rem;">
+            <source src="images/piezo-with-preamp.mp4" type="video/mp4">
+          </video>
+          <figcaption>The same piezo through the preamp.</figcaption>
+        </figure>
+      </div>
+
+      <div class="split">
+        <div class="text">
+          <p>Once everything worked on the breadboard, it was time to start soldering. I planned every board's layout
+            before soldering anything, then built three stripboards (and later drew the circuit diagrams below). I
+            started with the preamp. The
+            rest of the circuitry, for the pads, LEDs and rotary switch, was split across two boards: Board A for the
+            components on the right of the top panel, and Board B for the left. I'd planned to fit it all on one board
+            (and got a very decent way through the stripboard) but it got waayyyyy too messy so I started again with the
+            dual board setup.</p>
+          <p>This was one of my first times soldering, and it definitely showed. My joints were not exactly
+            professional, things
+            kept breaking, and I had to go back and resolder a lot of connections.</p>
+          <p>I also made a few mistakes when buying parts. I accidentally bought a two-pole, four-position (2P4T) rotary
+            switch instead of a single-pole one (1P4T) (meaning it contains 2 separate switches instead of one). Luckily
+            it still does the job but one pole is left unused. I bought a dual op-amp because, at the time, I thought
+            the drum would have two piezos, so half of that chip does nothing (I tied it off). And the panel-mount 3.5
+            mm
+            jack for the audio output turned out to be mono (even though the Amazon listing said stereo!!). That last
+            one caused a real mystery when developing the software (more on that later).</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/piezo-finished-stripboard.jpeg"
+              alt="The finished preamp soldered on stripboard, wired to the Bela">
+            <figcaption>The finished preamp board, wired to the Bela.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-row wide">
+        <figure>
+          <img src="images/piezo-preamp-schematic.svg" alt="Circuit diagram of the piezo preamp">
+          <figcaption>The preamp.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/board-a-schematic.svg" alt="Circuit diagram of Board A">
+          <figcaption>Board A: the right-hand side of the top panel.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/board-b-schematic.svg" alt="Circuit diagram of Board B">
+          <figcaption>Board B: the left-hand side of the top panel.</figcaption>
+        </figure>
+      </div>
+
+      <div class="split images-left">
+        <div class="text">
+          <p>Now that the boards were all done, I covered each FSR with foam. Originally the foam had three jobs: To
+            stop a
+            hit on one pad from triggering its neighbours (crosstalk); To stop the thud of hitting a pad from being
+            picked up by the piezo, and for aesthetic qualities (not having an ugly FSR pasted on the front of my
+            instrument). It turned out that the first two issues could be fixed pretty easily in software by having a
+            short lockout after every hit and a high-pass filter on the piezo (both explained below), so in the end the
+            foam is mainly there for looks.</p>
+          <p>The Trill Bar sits in a shallow divot in the top panel and is held in place with glue dots. It's actually
+            mounted upside down which the code corrects for. I superglued a ring of foam around the drum's hole, because
+            without it the drum rattled against the box and the piezo picked this up and it sounded horrible.</p>
+          <p>The piezo is fixed to the drum with masking tape. This was meant to be a temporary solution, but it made it
+            into the finished instrument because it's great for portability, whenever I want to take the drum to
+            different places, I can remove the drum from the chassis and take them separately. Inside the drum, a Velcro
+            strap holds the piezo's wires in place. Before I added it, the wires rested against the drum's lip and
+            buzzed horribly while I played.</p>
+          <p>Finally, the Bela is screwed to the bottom panel, and the back panel has a panel-mount 3.5mm jack for the
+            audio output and a USB-C socket for power.</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/inside-the-drum-2.JPG" alt="Inside the side of the box">
+            <figcaption>Inside the side of the finished box.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/inside-the-top-2.JPG" alt="Inside the top of the finished box">
+            <figcaption>Inside the top of the finished box.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <h3>Making the software</h3>
+
+      <p>The Talking Drum's software is in two halves that run together as one program on the Bela. The first half,
+        written in C++ (<code>render.cpp</code>), handles the control logic. It continuously samples the FSRs, rotary
+        switch and Trill Bar, and converts their raw readings into discrete control events. It also prepares the piezo
+        signal before passing it on. It filters out low thumps, plus other minor EQ settings, and adds a limiter to
+        prevent clipping. The second half is a set of Pure Data (Pd) patches, one for each effect (+ a main patch that
+        connects them all), which do all the sound processing. Pd runs inside the C++ program through libpd. The C++
+        passes it the cleaned drum sound, takes the processed sound back and controls it with short messages.</p>
+
+
+      <h3>The messages:</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Message</th>
+              <th>Sent when</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>fxN_on</code></td>
+              <td>An effect pad turns its effect on or off</td>
+              <td>0 = off, 1 = on</td>
+            </tr>
+            <tr>
+              <td><code>fxN_pos</code></td>
+              <td>A finger slides along the Trill Bar</td>
+              <td>0 to 1, in steps of 0.05</td>
+            </tr>
+            <tr>
+              <td><code>fxN_swipe</code></td>
+              <td>A finger flicks quickly along the Trill Bar</td>
+              <td>1 = right, -1 = left</td>
+            </tr>
+            <tr>
+              <td><code>timbre_preset</code></td>
+              <td>Timbre transfer turns on, or the switch turns while it's on</td>
+              <td>1 to 4</td>
+            </tr>
+            <tr>
+              <td><code>looper_state</code></td>
+              <td>The looper pad is hit</td>
+              <td>0 = off, 1 = recording, 2 = playing</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Each effect patch is given its pad number as an argument, for example <code>[chorus 3]</code>, and only listens
+        for messages with that number. To move an effect to a different pad, I only need to change one number in
+        <code>_main.pd</code> (excluding timbre transfer, as that has the rotary switch).
+      </p>
+
+      <h3>The control layer: render.cpp</h3>
+      <p> The Bela runs <code>render()</code> once for every small block
+        of audio, and every time it runs it reads all five pads. A pad counts as 'hit' when its voltage rises above
+        about 0.41 V,
+        and it has to drop back below half that before it can be hit again. The same
+        pad can't fire twice within 0.3 s, and for 50 ms after any hit, every other pad is ignored,
+        which stops crosstalk (one of the jobs the foam was originally meant to do).</p>
+      <p>The Trill Bar takes turns controlling each effect. Hitting the pad of an effect that's off turns it on and
+        gives it the Trill Bar. Hitting the pad of an effect
+        that's already on, but doesn't have the bar, takes the bar back. Hitting it again once it has the bar turns it
+        off. Each LED shows the status of its pad. When the LED is off the effect is too, when the LED's solid it means
+        it's on, and blinking means it has
+        the Trill Bar.</p>
+      <p>Sliding one finger along the bar sends the finger position to whichever effect has the bar,
+        rounded to 20 steps so Pd isn't flooded with tiny changes. A fast flick (covering 40% of the bar within 0.15s
+        of touching it) counts as a swipe instead, which shimmer and freeze use as a separate command. Two fingers turn
+        the bar into a master volume slider (left is silent, right is full) until both fingers lift.</p>
+      <p>The looper pad records gestures made to the Trill Bar. When hit,
+        it records every Trill Bar slide and swipe, along with when it happened and which effect it went to. Hit it
+        again and it plays them back on a loop. This allows me to keep playing new notes while the effects carry on
+        moving by
+        themselves. A third hit stops it. While it
+        plays, if I touch the bar for the effect the looper is moving, the loop leaves that
+        effect alone until I let go. Its LED blinks while
+        recording and stays solid while looping.</p>
+      <p>The switch is read as a voltage and rounded to the nearest of the four
+        presets. As it turns, the switch briefly touches nothing between positions, and the reading drops to 0 V,
+        which would flash through preset 4. So a new reading only counts once it has stayed steady for 50 ms. While
+        timbre transfer is on, turning the switch changes the preset straight away.</p>
+      <p>Before the drum's sound reaches Pd, C++ processes it in four steps:
+      </p>
+      <ul>
+        <li>A high-pass filter at about 70 Hz removes low thumps from knocking the drum and hitting the pads
+          (the other job the foam was meant to do)</li>
+        <li>An EQ cuts 3 dB around 220 Hz, where the low tongues (F#3 to B3, 182 to 242 Hz) sounded muddy, and lifts
+          the high end from 2.5 kHz by up to 4 dB, because the high end needed a boost (a downside of this is that the
+          small
+          amount of noise the piezo produced is also increased).</li>
+        <li>A boost of four times (+12 dB)</li>
+        <li>A limiter that pulls the loud strike at the start of each hit down to a fixed ceiling (0.6 of full scale,
+          releasing over about 150 ms) so the ringing
+          that follows can be turned up without the hits clipping</li>
+      </ul>
+      <p>The EQ fades out over about 45 ms whenever timbre transfer is on. Getting the levels right took a while, so
+        once a second the program prints the loudest input level to the Bela's console, which I used to set the Bela's
+        input gain so that hard hits come through strongly but don't clip.</p>
+      <p>Alongside the resistors, the code dims the LEDs by switching them on for only 20% of
+        the time, so it's technically flickering on and off very quickly, far too quickly for the eye though.</p>
+
+      <div class="split">
+        <div class="text">
+          <h3>The sound layer: Pure Data</h3>
+          <p><code>_main.pd</code> is a short but sweet patch. It takes the cleaned-up piezo signal and runs it through
+            the four effects
+            in order (timbre transfer, then chorus, then shimmer reverb, then freeze) before sending it to the
+            output. Chorus, shimmer and freeze all add their sound on top of the drum's dry sound rather than replacing
+            it. Timbre transfer blends between the two, but even fully wet, its sound is influenced by the tongues
+            I hit. Either way, the drum's own sound is still the centrepiece, which was one of my aims.</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/main-pd-patch.png" alt="Screenshot of the main Pure Data patch">
+            <figcaption>The main Pure Data patch.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <p>Timbre transfer makes the drum sound like a different instrument
+        using modal synthesis. For each of the drum's eight notes, a detector
+        made of two narrow band-pass filters listens for that one tongue, and an envelope follower measures how loudly
+        it's ringing. Neighbouring tongues bleed into each other's filters, so each detector subtracts half of its
+        neighbours' levels to leave only the tongue I actually hit. That level then excites four resonators (very narrow
+        filters fed with noise) tuned to the note multiplied by the overtone ratios of the chosen material. For the
+        struck presets, only the sudden rise at the start of a note gets through, like a hammer. For bowed glass, the
+        whole ongoing level controls the resonators, like a bow drawn across a glass. I made sure these detectors were
+        tuned to A = 432Hz rather than A=440Hz as my drum uses that tuning. The rotary switch picks one of four
+        presets:</p>
+      <ul>
+        <li>Music box: an octave up with high, widely spaced overtones like a plucked metal tine</li>
+        <li>Church bell: A hum note an octave below + the note itself + a minor third + the octave above,
+          I found these were the overtones that make a bell sound like a bell</li>
+        <li>Harp: the plain harmonic series, at 1, 2, 3 and 4 times the note</li>
+        <li>Bowed glass: stretched, inharmonic overtones at about 2.7, 5.2 and 8.5 times the note,
+          played with the "bow"</li>
+      </ul>
+      <p>The Trill Bar sets the balance between the drum and the new sound and starts at 75% new sound.</p>
+
+      <div class="split images-left">
+        <div class="text">
+          <p>Chorus (pad 3, bottom right) adds three slightly delayed copies of the sound on each
+            side, at 18, 22 and 26 ms. Each delay slowly drifts back and forth, with the three drifting a third of a
+            cycle
+            apart so that the copies never line up. The right side drifts 7% faster than the left, which 'widens' the
+            sound (though, through the mono jack this width is lost), and a
+            gentle low-pass filter at 5 kHz 'softens' the copies. The Trill Bar sets both the depth (2 to 14 ms of
+            drift) and
+            the speed (0.15 to 1 cycle a second).</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/chorus-pd-patch.png" alt="Screenshot of the Chorus Pure Data patch">
+            <figcaption>The chorus Pure Data patch.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="split images-left">
+        <div class="text">
+          <p>Shimmer reverb (pad 1, top left) first smears the sound through two all-pass
+            filters then feeds it into four delay lines of different lengths (41.3, 49.7, 59.1 and 67.9 ms) that feed
+            back
+            into each other. A low-pass filter in each 'softens' the tail as it fades. The shimmer comes from a pitch
+            shifter inside that loop, it takes part of the tail, filtered to between 150 Hz and 4 kHz so it doesn't get
+            muddy or harsh, shifts it up an octave and sends it back in. Each trip around, the echoes climb higher to
+            make a
+            halo effect above the drum. The Trill Bar moves between a plain reverb (left) and the full octave-up halo
+            (right). Swiping right gives a long tail and swiping left gives it a short one.</p>
+
+          <p>Freeze (pad 2, top right) records one second of whatever is coming out of
+            the chain at the moment it's turned on then plays it back as an endless drone. It doesn't actually loop the
+            recording, which would repeat
+            very noticeably. Instead, it plays two overlapping 0.4 s grains of the audio, restarting 2.5 times a second,
+            each faded
+            in and out smoothly
+            and each starting from a random spot in the recording, so the drone sounds like one long sustained sound.
+            The
+            Trill Bar sets the drone's level and brightness (a low-pass filter from 800 Hz to 8 kHz). Swiping right
+            re-records whatever is ringing now and swiping left fades the drone out over three
+            seconds.</p>
+        </div>
+        <div class="media"></div>
+      </div>
+      <div class="split">
+        <div class="text">
+          <h3>How the effects changed</h3>
+          <p>My original plan had chorus, timbre transfer and freeze, which all
+            survived, plus a granular stutter. For the granular stutter, the Bela would keep the last couple of seconds
+            of audio in a buffer and, when I hit a
+            pad, chop it into grains, with the Trill Bar setting how dense they were (very similar to freeze! But
+            instead of fading the grains in subtly, it would purposefully
+            be choppy and harsh to create a cool textural effect). I dropped it because another
+            performer in my group had something very similar. Its replacement was 'ping pong' which swept the sound back
+            and forth between the left and right speakers. Here, the Trill Bar would set the speed (from 8 seconds per
+            trip
+            to 4 trips a second).</p>
+          <p>As I was developing ping pong, I noticed that instead of the sound drifting left and right, it would act
+            like a tremolo where the sound would get louder and quieter.
+            The patch itself was panning
+            correctly, so it took a while to trace the problem to the panel-mount jack, which was mono (despite the
+            listing!!). A stereo effect is pointless through a mono output, so I replaced ping pong
+            with shimmer reverb,
+            and I'm very happy with the change!</p>
+        </div>
+        <div class="media">
+          <figure>
+            <img src="images/steel-drum-original-effects.jpeg"
+              alt="Handwritten plan for the effects: chorus, timbre transfer, resonance freeze and granular stutter">
+            <figcaption>My original effects plan, including the granular stutter that didn't make it.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <h3>Rehearsals</h3>
+      <p>The last changes came from rehearsing with my group. They pointed out that my first timbre preset, originally a
+        marimba, didn't quite fit the vibe of the piece we were making. I still wanted a snappier preset with a shorter
+        decay, so I replaced the marimba with the music box. It keeps that quick, plucky attack but fits
+        a bit better with the rest of the piece (in the final performance, and in rehearsals for that matter, this
+        timbre
+        preset was never used,
+        sad day for music box lovers :{ )</p>
+      <p>And that's it for the drum! To see and hear it in action, head over to <a href="result.html">The Result</a>.
+      </p>
+    </section>
+    <section id="references">
+      <h2>References</h2>
+      <ul class="references">
+        <li>GET HANDS DIRTY (2018) <em>How to Make a Tongue Drum</em>. Patreon. Available at: <a
+            href="https://www.patreon.com/gethandsdirty/posts/how-to-make-drum-19906814">https://www.patreon.com/gethandsdirty/posts/how-to-make-drum-19906814</a>
+          (Accessed: 13 December 2026).</li>
+        <li>King Crimson (1973) 'The Talking Drum', <em>Larks' Tongues in Aspic</em> [Album]. Island Records. Available
+          at: <a href="https://www.youtube.com/watch?v=OX6WB0vlDUg">https://www.youtube.com/watch?v=OX6WB0vlDUg</a>
+          (Accessed: 15 December 2026).</li>
+        <li>Loar, S. (2022) <em>Tongue Drum building tips</em> [Video]. YouTube. Available at: <a
+            href="https://www.youtube.com/watch?v=4gGDa-DorzM">https://www.youtube.com/watch?v=4gGDa-DorzM</a>
+          (Accessed: 13 December 2026).</li>
+        <li>SparkFun Electronics (n.d.) <em>Digital Handpan V2: The Touch Drum</em>. Available at: <a
+            href="https://news.sparkfun.com/2623">https://news.sparkfun.com/2623</a> (Accessed: 15 December 2026).</li>
+        <li>WhosTheVoss (2024) <em>Make AND TUNE A Wooden Tongue Drum (Log or Slit Drum)</em> [Video]. YouTube.
+          Available at: <a
+            href="https://www.youtube.com/watch?v=St-6LmqNzgc">https://www.youtube.com/watch?v=St-6LmqNzgc</a>
+          (Accessed: 13 December 2026).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>The Talking Drum, by Hugo Ongetta-Dagnoni, 2026</p>
+      <p style="flex-basis: 100%; font-size: 0.8rem;">This website was created with the (NON-EXCLUSIVE) assistance of
+        Generative AI.</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/hugo-ongetta-dagnoni-94b21b304" aria-label="LinkedIn"><i
+              class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+        <li><a href="https://github.com/hyuugoh" aria-label="GitHub"><i class="fa-brands fa-github"
+              aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

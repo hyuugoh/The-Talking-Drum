@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Result - The Talking Drum</title>
+  <meta name="description" content="The drum in action, on its own and in concert, and a look back at the project.">
+  <meta property="og:title" content="The Result - The Talking Drum">
+  <meta property="og:description"
+    content="The drum in action, on its own and in concert, and a look back at the project.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="site-bar__home" href="index.html">
+        <span>The Talking Drum</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Pages">
+        <ul>
+          <li><a href="project.html">The Background</a></li>
+          <li><a href="design.html">The Design</a></li>
+          <li><a href="result.html">The Result</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <h1>The Result</h1>
+    </div>
+
+    <section id="demo">
+      <h2>A longer video demo</h2>
+      <p>
+        Here's a longer, more musical video demonstration of The Talking Drum in action.
+      </p>
+      <p>
+        Please note the looper functionality isn't shown here.
+      </p>
+      <figure class="wide">
+        <div class="video" style="width: 100%; margin-inline: auto;">
+          <iframe src="https://www.youtube.com/embed/NFOt65r-7m0" title="The Talking Drum: video demonstration"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <figcaption>A longer demonstration of the drum.</figcaption>
+      </figure>
+    </section>
+
+    <section id="concert">
+      <h2>Concert</h2>
+      <figure class="wide">
+        <div class="video" style="width: 100%; margin-inline: auto;">
+          <iframe src="https://www.youtube.com/embed/0u0vVxSsO9s" title="IDMT Concert 2026"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <figcaption>IDMT Concert 2026.</figcaption>
+      </figure>
+
+      <div class="split even">
+        <div class="text">
+          <p>This is a video of the IDMT concert 2026, where The Talking Drum was premiered to an audience!</p>
+          <p>
+            This piece aims to demonstrate the capabilities of each of our group's instruments with a droney, glitchy
+            vibe.
+          </p>
+        </div>
+      </div>
+      <div class="text">
+        <h3>Performers</h3>
+        <ul>
+          <li>Hugo Ongetta-Dagnoni: The Talking Drum</li>
+          <li>Nadezhda Khalid: Voice Box</li>
+          <li>Nicolas Arellano-Guzman: Rhythmetchine</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reflection">
+      <h2>Reflection</h2>
+      <div class="wide">
+        <div class="text">
+          <h3>Looking back to the <a href="project.html#aims">aims</a></h3>
+          <p>
+            So, did I complete what I set out to accomplish? Was this project a success?
+          </p>
+          <p>
+            I think so! Let's take a look one by one:
+          </p>
+          <ul>
+            <li>
+              Keeping the drum's sound at the centre: Success. Of course, you can use the drum as just an electrified
+              steel tongue drum with its original sound, but chorus, shimmer reverb and freeze are all added
+              on top of the dry drum and add to its natural sound rather than replacing it. You might think 'well slow
+              down there Hugo, what about timbre transfer?'. Yes, when set to 100% wet, it does fully encapsulate the
+              drum's sound, but the timbres are made from the frequencies the drum resonates at, I'd say the drum's
+              still doing the talking!
+            </li>
+            <li>
+              Playing it should be easy/intuitive and feel natural: Success...ish. I find it simple to play, but there
+              are no markings on the drum to designate what each component
+              is/does, someone with knowledge of the drum has to tell you how to use it (more on this further down) and
+              I
+              haven't tested how quickly someone else can pick it up. Also, I tested how reliable the pads are. When
+              they're
+              firmly struck they register 98% of hits and register 85% when struck with a medium strength. But, they
+              only
+              register 68% of soft hits. Realistically though, its rare to hit the pads at a 'soft' level and its
+              definitely
+              rare in my playing style, but a missed one does slow the flow down.
+              Also, there's a contradiction in my design, the whole point of the pads is that you don't need to stop playing
+              to fiddle with the controls but I used a rotary switch for changing timbre transfer's presets (see future directions).
+            </li>
+            <li>
+              Self-containment: 90% Success. Every control sits on the drum itself and the only external components
+              needed are a power source and an audio out cable. To reach 100% success, a battery and speaker system
+              could be contained within the drum.
+            </li>
+            <li>
+              Low-latency: Mostly a Success. I measured latency by recording a microphone at the tongues and the Bela's
+              output together and comparing when each sound started over 20 strikes. The dry drum's latency is around
+              3.2 ms
+              and it comes well under the roughly 10 ms suggested for an instrument to feel immediate
+              (as stated in <a href="project.html">The Background</a>). But timbre transfer takes around 25.6 ms,
+              because
+              its detectors need a moment to recognise which tongue was hit. I never noticed this while playing,
+              probably
+              because the drum's own acoustic strike always comes first and our concert piece was built on slow swells
+              rather than sharp hits
+            </li>
+          </ul>
+        </div>
+
+        <h3>Challenges</h3>
+        <p>The first big challenge was that the initial strike of each hit was louder than the ring that followed, but
+          just turning the level up made the hits clip. I fixed this in the code by boosting the whole signal and then
+          squashing the hits with a limiter. Along the way I also found the low tongues sounded pretty muddy and the
+          high
+          end needed lifting, so I added an EQ to fix the drum's sound.</p>
+          <p>Getting timbre transfer to recognise notes was a challenge too. My first plan was to use Pure Data's pitch
+          tracker (sigmund~), but it was too unreliable on the Bela, so I built a separate detector for each of the
+          eight tongues instead. The catch with this is that now this system only works on specifically this model of 
+          drum and to use a different drum would need the detectors retuned.</p>
+        <p>The next challenge was unwanted noise. The piezo picks up all vibrations and the drum rattled against the box
+          until I superglued a foam ring around its hole, and the piezo's wires buzzed horribly against the drum's lip
+          until I strapped them down with Velcro.</p>
+        <p>Soldering was a challenge all of its own because I had rarely done it before. My joints weren't up to a
+          professional standard, connections kept breaking, and I spent a lot of time going back and resoldering.
+          Splitting the circuitry across separate boards made the wiring easier to follow and the faults easier to
+          find,
+          though wire management is still an issue in the finished result.</p>
+        <p>A few purchasing mistakes were made (as previously discussed). I bought a two-pole switch instead of a
+          single-pole one, a dual op-amp I only needed half of, and a panel-mount jack that turned out to be mono
+          (despite
+          the listing saying stereo!! Still very upset with this!). The first two issues didn't pose a functional
+          problem
+          but the last one definitely did. To remedy this, I changed my ping-pong effect to shimmer reverb and I'm
+          chuffed
+          with the result of that change.</p>
+        <p>Finally, there were time-related challenges. As said in the design segment, I had to drop the hinged-front
+          part
+          of the box as repairs were ongoing and there was no time left to implement this. I also was unable to decorate
+          the box to my liking, which left out key details about the components on the box.</p>
+
+        <h3>New skills</h3>
+        <p>To say that I learned new skills during this project would be a massive understatement. From this project, I
+          learned countless carpentry skills that I would love to take forward onto new projects.
+          Alongside this I also took a venture into electronic engineering, I'd had some experience in the past of
+          course,
+          but I hadn't touched circuit design before and I greatly refreshed my soldering skills.
+          Coming from a computer science background, C++ wasn't new to me but Pure Data was, and I had a blast learning
+          how to use it and, again, would love to involve myself with projects relating to it in the future.
+          Also, even though it wasn't relevant to the final result, I learnt TONS about wooden tongue drums. I'd spent
+          hours and hours and hours scouring every YouTube tutorial, forum post, blog and paper about designing tongue
+          drums, what materials to use, what tools are needed, construction and finishing of wooden tongue drums. This
+          research will not go unused in the future! My next plan is to fulfil my wooden tongue drum dreams and make
+          one
+          I'm proud of.
+        </p>
+
+        <h3>Future directions</h3>
+        <p>
+          There's plenty I'd like to take further.
+          I would've liked to add markings to the top of the box so it's clear what each pad and control does and I'd
+          also
+          like to have painted it. My artist friend was going to paint it for me, but they weren't available in time.
+          I'd
+          also like to make the drum even more self-contained by adding a battery for power and a speaker so there's an
+          option to play the audio out of the drum itself.
+        </p>
+        <p>
+          I'd also add more swipe gestures. Right now only freeze and shimmer use them and I think chorus and timbre
+          transfer could easily have their own, for example chorus could have a swipe that changes the modulation
+          effect,
+          maybe into a phaser/flanger?
+        </p>
+        <p>
+        Timbre transfer has room to grow too. Faster detectors could cut its lag and detectors that tune themselves (for
+        example using machine learning) would let it work with other drums. Also, more resonances per note would bring
+        the materials closer to the real object being emulated. Swiping on the trill bar to change materials would replace
+        the need for a rotary switch and would also help to fulfil my original aims. Finally, once
+        the box has labels, I'd also like to run a study with other players to see how quickly people really pick it up.
+        </p>
+        <p>
+          Last point, I'd rebuild the chassis to be a bit smaller that fits more snugly around the drum and with tidier
+          wire
+          management inside. This'd make it easier to carry and repair and probably less prone to the loose connections
+          that caused so much resoldering.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>The Talking Drum, by Hugo Ongetta-Dagnoni, 2026</p>
+      <p style="flex-basis: 100%; font-size: 0.8rem;">This website was created with the (NON-EXCLUSIVE) assistance of
+        Generative AI.</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/hugo-ongetta-dagnoni-94b21b304" aria-label="LinkedIn"><i
+              class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+        <li><a href="https://github.com/hyuugoh" aria-label="GitHub"><i class="fa-brands fa-github"
+              aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>
